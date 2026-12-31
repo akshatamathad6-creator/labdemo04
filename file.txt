@@ -1,0 +1,7 @@
+Student mangement system
+Student mangement system
+Module1:Student name
+Module2:Student USN
+Module3:Student branch
+Module4:Student Rollno
+Module5:Student course
